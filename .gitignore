@@ -1,0 +1,60 @@
+# ============================================================
+# PS-Trading .gitignore
+# ============================================================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# --- Virtual Environments ---
+.venv/
+venv/
+ENV/
+
+# --- Environment ---
+.env
+*.env.local
+
+# --- Database ---
+*.db
+*.sqlite3
+
+# --- IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- Node ---
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# --- Build ---
+frontend/dist/
+*.log
+
+# --- Testing ---
+.pytest_cache/
+.coverage
+htmlcov/
+coverage/
+
+# --- Docker ---
+.docker/
+
+# --- Cleanup ---
+Delete/
+
