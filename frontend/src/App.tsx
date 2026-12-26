@@ -139,7 +139,7 @@ ${marketData.quant_summary}
 ${JSON.stringify(marketData.ohlcv_m15)}
 `;
 try {
- if (API_KEY.includes("ใส่_API_KEY")) {
+ if (!API_KEY) {
     throw new Error("API Key Not Configured");
  }
  const res = await fetchWithRetry('https://api.deepseek.com/chat/completions', {
@@ -184,6 +184,7 @@ ${riskRuleStr}
 "risk_reward_ratio": (ตัวเลข R:R), "reasoning": "เหตุผลสั้นๆ"
 }`;
 try {
+ if (!API_KEY) throw new Error("AI_PROXY_NOT_CONFIGURED");
  const res = await fetchWithRetry('https://api.deepseek.com/chat/completions', {
    method: 'POST',
    headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${API_KEY}` },
