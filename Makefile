@@ -19,11 +19,11 @@ frontend: ## Start frontend dev server
 
 # --- Testing ---
 test: ## Run all tests
-	cd backend && pytest tests/ -v --tb=short
+	cd backend && pytest ../tests/backend/ -v --tb=short
 	cd frontend && npm test
 
 test-backend: ## Run backend tests only
-	cd backend && pytest tests/backend/ -v --tb=short
+	cd backend && pytest ../tests/backend/ -v --tb=short
 
 test-frontend: ## Run frontend tests only
 	cd frontend && npm test
