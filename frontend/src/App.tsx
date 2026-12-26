@@ -4,7 +4,7 @@ Activity, BarChart2, ShieldAlert, Zap, Play, Settings, Terminal,
 FileText, CheckCircle, Clock, TrendingUp, TrendingDown, RefreshCcw, Cpu, Server, Crosshair, Award, AlertTriangle, Database
 } from 'lucide-react';
 const BACKEND_URL = "http://localhost:8000";
-const API_KEY = "sk-71745701c9af42f785cff8cbfcf9c40f";
+const API_KEY = ""; // Provider credentials must remain server-side.
 const MODEL_TEXT = "deepseek-chat";
 type WorkflowState = 'IDLE' | 'FETCHING_DATA' | 'DATA_READY' | 'ANALYZING_ALPHA' | 'ALPHA_READY' | 'SCORING_RISK' | 'RISK_READY' | 'EXECUTING_ORDER' | 'ORDER_EXECUTED';
 interface MarketData {
